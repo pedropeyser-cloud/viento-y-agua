@@ -19,6 +19,7 @@ h3{font:800 16px/1.2 var(--fh);margin:0 0 2px}
 .ui{display:grid;gap:var(--gap);padding:calc(var(--gap) + env(safe-area-inset-top)) var(--gap) calc(84px + env(safe-area-inset-bottom));
  grid-template-columns:minmax(0,1fr);grid-template-areas:"top" "dias" "hero" "map" "hours" "facts" "gear" "agua" "models" "pie";min-height:100vh;min-height:100dvh;align-content:start}
 .c{background:var(--card);border-radius:var(--r);border:var(--bd);padding:var(--pad)}
+.c:empty{display:none}
 
 /* barra superior */
 .top{grid-area:top;display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}

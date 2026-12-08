@@ -1,6 +1,6 @@
 /* Modo sin conexión: guarda la app para abrirla en la orilla sin señal.
    El pronóstico no pasa por acá: la app guarda su propia copia por spot. Subir VERSION en cada cambio. */
-const VERSION = 'va-1';
+const VERSION = 'va-2';
 const APP = ['./', 'index.html', 'css/app.css', 'js/datos.js', 'js/equipo.js', 'js/pronostico.js', 'js/mapa.js', 'js/hoy.js', 'js/app.js',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
