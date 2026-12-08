@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Viento y agua</title>
+<meta name="description" content="El viento por hora en los clubes y spots náuticos de Córdoba, cómo entra en cada orilla y referencias de equipo.">
+<meta name="theme-color" content="#f3f1ec">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="ui" id="app">
+  <nav class="nav" aria-label="Secciones">
+    <a class="on" href="./" aria-current="page">Hoy</a>
+    <span class="off">Spots<small>pronto</small></span>
+    <span class="off">Mi equipo<small>pronto</small></span>
+    <span class="off">Mercado<small>pronto</small></span>
+    <span class="off">Comunidad<small>pronto</small></span>
+  </nav>
+  <header class="top">
+    <span class="brand">Viento y agua</span>
+    <label class="spotl"><span class="sr">Club o spot</span><select id="spot" class="spot"></select></label>
+    <span class="est" id="est" aria-live="polite"></span>
+    <button class="act" id="act" type="button">Actualizar</button>
+  </header>
+  <div class="dias" id="dias" role="tablist" aria-label="Día"></div>
+  <section class="c hero" id="hero" aria-live="polite"></section>
+  <section class="c map" id="map"></section>
+  <section class="facts" id="facts"></section>
+  <section class="c hours" id="hours"></section>
+  <section class="c models" id="models"></section>
+  <section class="c gear" id="gear"></section>
+  <section class="c agua" id="agua"></section>
+  <footer class="pie">
+    <p>Pronóstico: Open-Meteo, con los modelos GFS, ICON, ECMWF y GEM. Lagos: © colaboradores de OpenStreetMap (ODbL). Orillas: cálculo propio sobre el mapa y la foto satelital; los árboles, edificios y cerros pegados a la costa no entran en el cálculo.</p>
+    <p>Equipo: Poole Harbour (velas), Airush (cometas), Windance (wings). Agua: INA, 2024. Es información para que cada uno decida.</p>
+  </footer>
+</div>
+<script src="js/datos.js"></script>
+<script src="js/equipo.js"></script>
+<script src="js/pronostico.js"></script>
+<script src="js/mapa.js"></script>
+<script src="js/hoy.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
